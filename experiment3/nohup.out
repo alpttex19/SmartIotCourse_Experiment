@@ -1,0 +1,29 @@
+[W 09:02:13.447 NotebookApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 09:02:13.448 NotebookApp] The port 8888 is already in use, trying another port.
+[I 09:02:13.461 NotebookApp] Serving notebooks from local directory: /home/pi/experiment/experiment3
+[I 09:02:13.462 NotebookApp] The Jupyter Notebook is running at:
+[I 09:02:13.462 NotebookApp] http://(raspberrypi or 127.0.0.1):8889/
+[I 09:02:13.462 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 09:04:08.186 NotebookApp] received signal 15, stopping
+[I 09:04:08.188 NotebookApp] Shutting down 0 kernels
+[W 09:04:16.314 NotebookApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 09:04:16.315 NotebookApp] The port 8888 is already in use, trying another port.
+[I 09:04:16.329 NotebookApp] Serving notebooks from local directory: /home/pi/experiment/experiment3
+[I 09:04:16.329 NotebookApp] The Jupyter Notebook is running at:
+[I 09:04:16.329 NotebookApp] http://(raspberrypi or 127.0.0.1):8889/
+[I 09:04:16.329 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[W 09:12:11.299 NotebookApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 09:12:11.299 NotebookApp] The port 8888 is already in use, trying another port.
+[I 09:12:11.300 NotebookApp] The port 8889 is already in use, trying another port.
+[I 09:12:11.313 NotebookApp] Serving notebooks from local directory: /home/pi/experiment/experiment3
+[I 09:12:11.313 NotebookApp] The Jupyter Notebook is running at:
+[I 09:12:11.313 NotebookApp] http://(raspberrypi or 127.0.0.1):8890/
+[I 09:12:11.313 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[W 09:57:04.202 NotebookApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 09:57:04.223 NotebookApp] Serving notebooks from local directory: /home/pi/experiment/experiment3
+[I 09:57:04.223 NotebookApp] The Jupyter Notebook is running at:
+[I 09:57:04.223 NotebookApp] http://(raspberrypi or 127.0.0.1):8888/
+[I 09:57:04.223 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[W 09:57:27.475 NotebookApp] 404 GET /tree/experiment/experiment3 (192.168.1.2) 167.56ms referer=None
+[I 09:57:32.907 NotebookApp] 302 GET / (192.168.1.2) 1.90ms
+[I 09:57:48.688 NotebookApp] Saving file at /agentp2p.py

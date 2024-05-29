@@ -1,0 +1,65 @@
+[W 06:31:22.983 NotebookApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 06:31:23.002 NotebookApp] Serving notebooks from local directory: /home/pi/experiment/experiment2
+[I 06:31:23.002 NotebookApp] The Jupyter Notebook is running at:
+[I 06:31:23.003 NotebookApp] http://(raspberrypi or 127.0.0.1):8888/
+[I 06:31:23.003 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[I 06:39:13.183 NotebookApp] Saving file at /agentp2p.py
+[I 06:43:17.264 NotebookApp] Saving file at /agentp2p.py
+[I 06:43:42.415 NotebookApp] Saving file at /agentp2p.py
+[I 06:44:09.728 NotebookApp] Saving file at /agentp2p.py
+[I 06:44:28.624 NotebookApp] Saving file at /agentp2p.py
+[I 06:45:02.242 NotebookApp] Saving file at /agentp2p.py
+[I 06:45:47.843 NotebookApp] Saving file at /agentp2p.py
+[I 06:57:22.620 NotebookApp] Saving file at /agentp2p.py
+[I 06:58:15.451 NotebookApp] Saving file at /agentp2p.py
+[I 06:58:58.044 NotebookApp] Saving file at /agentp2p.py
+[I 06:59:43.013 NotebookApp] Saving file at /agentp2p.py
+[I 07:00:10.012 NotebookApp] Saving file at /agentp2p.py
+[I 07:00:19.548 NotebookApp] Saving file at /agentp2p.py
+[I 07:00:29.445 NotebookApp] Saving file at /agentp2p.py
+[I 07:00:30.117 NotebookApp] Saving file at /agentp2p.py
+[I 07:02:26.063 NotebookApp] Saving file at /agentp2p.py
+[I 07:02:33.150 NotebookApp] Saving file at /agentp2p.py
+[I 07:03:09.790 NotebookApp] Saving file at /agentp2p.py
+[I 07:07:43.630 NotebookApp] Saving file at /agentp2p.py
+[I 07:07:47.260 NotebookApp] Saving file at /agentp2p.py
+[I 07:08:13.404 NotebookApp] Saving file at /agentp2p.py
+[I 07:12:44.694 NotebookApp] Saving file at /agentp2p.py
+[I 07:12:48.628 NotebookApp] Saving file at /agentp2p.py
+[I 07:12:54.964 NotebookApp] Saving file at /agentp2p.py
+[I 07:13:21.700 NotebookApp] Saving file at /agentp2p.py
+[I 07:13:26.532 NotebookApp] Saving file at /agentp2p.py
+[I 07:14:13.350 NotebookApp] Saving file at /agentp2p.py
+[I 07:15:13.671 NotebookApp] Saving file at /agentp2p.py
+[I 07:15:31.686 NotebookApp] Saving file at /agentp2p.py
+[I 07:15:49.110 NotebookApp] Saving file at /agentp2p.py
+[I 07:16:37.751 NotebookApp] Saving file at /agentp2p.py
+[I 07:17:16.663 NotebookApp] Saving file at /agentp2p.py
+[I 07:17:19.143 NotebookApp] Saving file at /agentp2p.py
+[I 07:17:53.671 NotebookApp] Saving file at /agentp2p.py
+[I 07:18:07.048 NotebookApp] Saving file at /agentp2p.py
+[I 07:18:12.952 NotebookApp] Saving file at /agentp2p.py
+[I 07:18:26.024 NotebookApp] Saving file at /agentp2p.py
+[I 07:18:27.656 NotebookApp] Saving file at /agentp2p.py
+[I 07:19:11.111 NotebookApp] Saving file at /agentp2p.py
+[I 07:19:15.030 NotebookApp] Saving file at /agentp2p.py
+[I 07:19:18.343 NotebookApp] Saving file at /agentp2p.py
+[I 07:20:00.360 NotebookApp] Saving file at /agentp2p.py
+[I 07:20:25.496 NotebookApp] Saving file at /agentp2p.py
+[I 07:20:55.672 NotebookApp] Saving file at /agentp2p.py
+[I 07:21:11.001 NotebookApp] Saving file at /agentp2p.py
+[I 07:21:13.063 NotebookApp] Saving file at /agentp2p.py
+[I 07:21:22.745 NotebookApp] Saving file at /agentp2p.py
+[I 07:22:30.696 NotebookApp] Saving file at /agentp2p.py
+[I 07:22:38.793 NotebookApp] Saving file at /agentp2p.py
+[I 07:23:22.009 NotebookApp] Saving file at /agentp2p.py
+[I 07:23:27.753 NotebookApp] Saving file at /agentp2p.py
+[I 07:23:58.041 NotebookApp] Saving file at /agentp2p.py
+[I 07:25:12.041 NotebookApp] Saving file at /agentp2p.py
+[I 07:25:15.752 NotebookApp] Saving file at /agentp2p.py
+[I 07:25:21.690 NotebookApp] Saving file at /agentp2p.py
+[I 07:26:16.826 NotebookApp] Saving file at /agentp2p.py
+[I 07:26:20.666 NotebookApp] Saving file at /agentp2p.py
+[C 07:36:09.514 NotebookApp] received signal 15, stopping
+[C 07:36:09.516 NotebookApp] received signal 15, stopping
+[I 07:36:09.517 NotebookApp] Shutting down 0 kernels

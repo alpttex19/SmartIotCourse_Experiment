@@ -1,0 +1,9 @@
+[W 06:46:30.217 NotebookApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 06:46:30.237 NotebookApp] Serving notebooks from local directory: /home/pi/experiment
+[I 06:46:30.238 NotebookApp] The Jupyter Notebook is running at:
+[I 06:46:30.238 NotebookApp] http://(raspberrypi or 127.0.0.1):8888/
+[I 06:46:30.238 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[I 07:01:05.043 NotebookApp] Saving file at /experiment4/agentp2p.py
+[I 07:17:11.562 NotebookApp] Saving file at /experiment4/agentp2p.py
+[I 07:21:12.713 NotebookApp] Saving file at /experiment4/agentp2p.py
+[I 07:25:07.366 NotebookApp] Saving file at /experiment4/agentp2p.py
